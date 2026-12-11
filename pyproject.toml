@@ -1,0 +1,17 @@
+[project]
+name = "software-fivem-2026"
+version = "0.3.0"
+description = "Sample preset printer for FiveM"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+software-fivem-2026 = "software_fivem_2026.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# fuvs-d45c
