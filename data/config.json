@@ -1,0 +1,15 @@
+{
+  "build": "w79f-8c443d",
+  "stack": [
+    "go",
+    "lua",
+    "php"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 892,
+  "rev": "8zxa-87be"
+}
