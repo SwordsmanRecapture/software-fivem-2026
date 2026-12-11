@@ -1,0 +1,7 @@
+# w79f-8c443d
+vendor/
+composer.lock
+luac.out
+bin/
+*.luac
+# uxmv-7fc8
